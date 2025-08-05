@@ -1,16 +1,29 @@
-## Hi there 👋
+<h1 align="center">Hi there 👋 I'm Parsa</h1>
 
-<!--
-**Aparsash/Aparsash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+💻 <strong>Computer Science Student</strong> <br>
+🌐 <strong>Python & Web Development Enthusiast</strong> <br>
+🚀 Currently learning <strong>Django</strong>, <strong>AI</strong> & <strong>Machine Learning</strong> <br>
+🤝 Open to work and collaboration opportunities
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Skills & Interests
+
+- 💻 Python (Core & OOP)
+- 🌐 HTML5, CSS3, JavaScript (Basics)
+- ⚙️ Flask, Django (in progress)
+- 📚 Learning AI, ML, and backend development best practices
+- 🌍 Fluent in  **German** and  **English** (not Good as German)
+
+---
+
+### 📫 Let's Connect
+
+<p align="center">
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://t.me/yourTelegramUsername"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/yourLinkedInUsername"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.reddit.com/user/yourRedditUsername"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white"/></a>
+</p>
